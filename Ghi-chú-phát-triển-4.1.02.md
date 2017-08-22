@@ -5,6 +5,13 @@ $sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module,
 $sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module, config_name, config_value) VALUES ('" . $lang . "', '" . $module_name . "', 'timeoutcomm', '360')";
 ```
 
+Ví dụ:
+
+```sql
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videos', 'perpagecomm', '5');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videos', 'timeoutcomm', '360');
+```
+
 # Xóa file thừa
 
 ```
