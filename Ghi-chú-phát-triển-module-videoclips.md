@@ -1,4 +1,6 @@
-# Chức năng comment
+# Ghi chú phát triển 4.1.02
+
+## Chức năng comment
 
 ```php
 $sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module, config_name, config_value) VALUES ('" . $lang . "', '" . $module_name . "', 'perpagecomm', '5')";
