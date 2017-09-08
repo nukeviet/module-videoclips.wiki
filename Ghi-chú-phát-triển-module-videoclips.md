@@ -1,3 +1,5 @@
+# Ghi chú phát triển 4.2.02
+
 # Ghi chú phát triển 4.1.02
 
 ## Chức năng comment
