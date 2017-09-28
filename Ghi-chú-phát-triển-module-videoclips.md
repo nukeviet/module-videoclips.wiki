@@ -15,6 +15,7 @@ Bước 3: Sau khi thực hiện xóa file video.php
 ```php
 $sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module, config_name, config_value) VALUES ('" . $lang . "', '" . $module_name . "', 'perpagecomm', '5')";
 $sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module, config_name, config_value) VALUES ('" . $lang . "', '" . $module_name . "', 'timeoutcomm', '360')";
+ +$sql_create_module[] = "INSERT INTO " . NV_CONFIG_GLOBALTABLE . " (lang, module, config_name, config_value) VALUES ('" . $lang . "', '" . $module_name . "', 'clean_title_video', '0')"; 
 ```
 
 Ví dụ:
@@ -22,6 +23,7 @@ Ví dụ:
 ```sql
 INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videos', 'perpagecomm', '5');
 INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videos', 'timeoutcomm', '360');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videos', 'clean_title_video', '0');
 ```
 
 # Xóa file thừa
