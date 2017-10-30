@@ -1,3 +1,27 @@
+Chạy lại các câu lệnh sau
+
+```sql
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'idhomeclips', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'otherClipsNum', '16');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'playerAutostart', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'playerSkin', '');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'playerMaxWidth', '640');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'clean_title_video', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'commNum', '20');
+
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'auto_postcomm', '1');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'allowed_comm', '6');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'view_comm', '6');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'setcomm', '4');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'activecomm', '1');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'emailcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'adminscomm', '');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'sortcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'captcha', '1');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'perpagecomm', '5');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'videoclips', 'timeoutcomm', '360');
+```
+
 # Cập nhật giao diện playvideo
 
 ## Cập nhật giao diện các block
