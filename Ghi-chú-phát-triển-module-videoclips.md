@@ -1,3 +1,5 @@
+# Ghi chú phát triển 4.3.00
+
 # Ghi chú phát triển 4.2.02
 
 Hiện tại module đã chuyển cấu hình config từ file sang database. Chính vì lý do này mà các bạn cần thực hiện việc cập nhật database theo công cụ tự động sau:
