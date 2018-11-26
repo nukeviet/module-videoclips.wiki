@@ -1,4 +1,8 @@
-# Ghi chú phát triển 4.3.00
+# Ghi chú phát triển 4.3.04
+
+```sql
+ALTER TABLE `nv4_vi_videoclips_clip` ADD `userid` MEDIUMINT(8) UNSIGNED NOT NULL DEFAULT '0' AFTER `tid`, ADD INDEX `userid` (`userid`);
+```
 
 # Ghi chú phát triển 4.2.02
 
