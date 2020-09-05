@@ -2,6 +2,8 @@
 
 ```sql
 ALTER TABLE `nv4_vi_videoclips_clip` ADD `userid` MEDIUMINT(8) UNSIGNED NOT NULL DEFAULT '0' AFTER `tid`, ADD INDEX `userid` (`userid`);
+INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'videoclips', 'viewtype', 'viewgrid');
+INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'videoclips', 'liketool', '1');
 ```
 
 # Ghi chú phát triển 4.2.02
